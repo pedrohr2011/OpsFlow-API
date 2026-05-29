@@ -1,0 +1,17 @@
+{
+  "name": "opsflow-api",
+  "version": "0.1.0",
+  "description": "Reliable webhook and job orchestration API for business automations.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "webhooks",
+    "automation",
+    "retries",
+    "backend"
+  ],
+  "author": "Pedro Henrique Rainha de Souza",
+  "license": "MIT"
+}
